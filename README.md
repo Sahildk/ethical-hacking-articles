@@ -49,4 +49,4 @@ Preventing social engineering requires a defense-in-depth approach that blends t
 In the digital era, cybersecurity is no longer solely the responsibility of the IT department; it is a collective organizational duty. As long as humans interact with digital systems, social engineering will remain a prominent threat. By understanding the psychology of these attacks, deploying rigorous ethical hacking simulations, and fostering a culture of vigilant skepticism, organizations can effectively patch their most critical vulnerability: the human element.
 
 ---
-*Author: [Your Name] | Ethical Hacking & Cybersecurity Portfolio*
+*Author: [Sahil Sawata Deore] | Ethical Hacking & Cybersecurity Portfolio*
